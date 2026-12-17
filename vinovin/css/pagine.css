@@ -1,0 +1,78 @@
+/* Layout in px sul formato 1920×1080. */
+.velo { position: absolute; inset: 0; background: rgba(40, 30, 48, 0.35); }
+
+/* ---------------- HOME ---------------- */
+.p-home .intro { position: absolute; left: 0; right: 0; top: 80px; text-align: center; }
+.p-home h1 {
+  margin: 0; font-family: var(--font-titolo); font-weight: 700; font-size: 170px;
+  line-height: 1; letter-spacing: 0.04em; color: var(--crema);
+}
+.p-home .sottotitolo {
+  margin: 14px 0 0; font-family: var(--font-titolo); font-weight: 600; font-size: 72px; line-height: 1.1; color: var(--crema);
+}
+.p-home .descrizione {
+  width: 1460px; margin: 40px auto 0; font-size: 36px; line-height: 1.5; color: var(--crema);
+}
+.p-home .menu {
+  position: absolute; left: 0; right: 0; bottom: 60px;
+  display: flex; justify-content: center; gap: 360px;
+}
+.voce { display: flex; flex-direction: column; align-items: center; cursor: pointer; }
+.voce img { display: block; width: 270px; height: 270px; transition: transform 0.15s; }
+.voce span.nome {
+  margin-top: 8px; padding: 6px 24px; font-weight: 500; font-size: 48px; line-height: 1.2; color: var(--crema);
+}
+.voce:active img { transform: scale(0.94); }
+
+/* ---------------- PAGINE (segnaposto) ---------------- */
+.p-segnaposto .centro {
+  position: absolute; left: 0; right: 0; top: 0; bottom: 0; display: flex; flex-direction: column;
+  align-items: center; justify-content: center; text-align: center;
+}
+.p-segnaposto h1 { margin: 0; font-family: var(--font-titolo); font-weight: 700; font-size: 130px; line-height: 1.1; }
+.p-segnaposto p { margin: 30px 0 0; font-size: 36px; color: var(--grigio); }
+
+/* ---------------- PROTOSTORIA ---------------- */
+.filigrana { position: absolute; right: 60px; bottom: 90px; width: 640px; height: 640px; opacity: 0.1; pointer-events: none; }
+.p-menu .intro { position: absolute; left: 160px; right: 160px; top: 110px; }
+.p-menu h1, .p-approfondimento h1 { margin: 0; font-family: var(--font-titolo); font-weight: 700; line-height: 1.05; color: var(--crema); }
+.p-menu h1 { font-size: 130px; }
+.p-menu .intro p { margin: 22px 0 0; width: 1300px; font-size: 38px; line-height: 1.4; color: var(--crema); }
+.elenco {
+  position: absolute; left: 160px; right: 160px; top: 450px;
+  display: grid; grid-template-columns: 1fr 1fr; gap: 24px 60px;
+}
+.elenco a {
+  display: flex; align-items: center; min-height: 118px; padding: 12px 28px 12px 20px;
+  border: 2px solid rgba(249, 244, 230, 0.35); border-radius: 18px; background: rgba(40, 30, 48, 0.45); cursor: pointer;
+}
+.elenco a:active { background: rgba(249, 244, 230, 0.25); }
+.elenco img { flex: none; width: 90px; height: 90px; margin-right: 24px; }
+.elenco span { font-family: var(--font-titolo); font-weight: 600; font-size: 40px; line-height: 1.12; color: var(--crema); }
+
+/* ---------------- APPROFONDIMENTO ---------------- */
+.velo-forte { background: rgba(40, 30, 48, 0.55); }
+.p-approfondimento .testo { position: absolute; left: 160px; right: 160px; top: 90px; bottom: 150px; }
+.p-approfondimento h1 { font-size: 66px; margin-bottom: 30px; }
+.p-approfondimento p { margin: 0 0 18px; font-size: 1em; line-height: 1.42; color: var(--crema); }
+.p-approfondimento h2 { margin: 26px 0 10px; font-family: var(--font-titolo); font-weight: 700; font-size: 1.45em; line-height: 1.15; color: var(--corallo); }
+.p-approfondimento ul { margin: 0 0 24px; padding: 0; list-style: none; }
+.p-approfondimento li { position: relative; margin-bottom: 12px; padding-left: 64px; font-size: 1em; line-height: 1.42; }
+.p-approfondimento li::before {
+  content: ""; position: absolute; left: 0; top: 4px; width: 44px; height: 44px;
+  background: url("../img/brocca.png") center / contain no-repeat;
+}
+.ico-anfora li::before { background-image: url("../img/anfora.png"); }
+
+/* barra di navigazione tra approfondimenti */
+.barra-appr { position: absolute; left: 0; right: 0; bottom: 24px; height: 96px; z-index: 5; }
+.barra-appr .tasto { position: absolute; width: 96px; height: 96px; padding: 16px; border: 0; background: none; cursor: pointer; }
+.barra-appr .tasto svg {
+  display: block; width: 64px; height: 64px; padding: 16px; border-radius: 50%;
+  background: rgba(249, 244, 230, 0.16); fill: none; stroke: var(--crema);
+  stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round;
+}
+.barra-appr .tasto:active svg { background: rgba(249, 244, 230, 0.4); transform: scale(0.92); }
+#btn-prec { left: 790px; top: 0; }
+#btn-succ { right: 790px; top: 0; }
+.conta { position: absolute; left: 0; right: 0; top: 0; line-height: 96px; text-align: center; font-weight: 500; font-size: 32px; color: var(--grigio); }

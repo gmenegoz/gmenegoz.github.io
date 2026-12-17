@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  config.xml per la VIN OVIN - Codroipo (MIRS) - Samsung QB24C-T, Tizen 7.0 (TEP)
+  Regole d'oro:
+   - package: ESATTAMENTE 10 caratteri alfanumerici
+   - application id = <package>.<NomeApp>
+   - <name> SENZA spazi e identico a <widgetname> in sssp_config.xml e al nome del .wgt
+   - nella cartella src/ metti SOLO i file dell'app (niente .vscode, README, ecc.)
+-->
+<widget xmlns="http://www.w3.org/ns/widgets"
+        xmlns:tizen="http://tizen.org/ns/widgets"
+        id="http://mirs.museo/codroipo"
+        version="1.0.0"
+        viewmodes="fullscreen">
+
+    <tizen:application id="MIRSCdr001.VinOvin" package="MIRSCdr001" required_version="3.0"/>
+    <tizen:profile name="tv-samsung"/>
+
+    <name>VinOvin</name>
+    <author email="info@example.org">MIRS</author>
+    <content src="index.html"/>
+    <icon src="icon.png"/>
+
+    <!-- I contenuti sono offline; internet e filesystem servono solo a stats.js (statistiche aggregate). -->
+    <feature name="http://tizen.org/feature/screen.size.all"/>
+    <tizen:privilege name="http://tizen.org/privilege/internet"/>
+    <tizen:privilege name="http://tizen.org/privilege/filesystem.read"/>
+    <tizen:privilege name="http://tizen.org/privilege/filesystem.write"/>
+    <access origin="*" subdomains="true"/>
+
+    <tizen:setting screen-orientation="landscape"
+                   context-menu="disable"
+                   background-support="disable"
+                   encryption="disable"
+                   install-location="auto"
+                   hwkey-event="enable"/>
+</widget>

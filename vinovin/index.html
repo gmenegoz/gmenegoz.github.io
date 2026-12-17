@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=1920, height=1080, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <title>VIN OVIN – La Storia del Vino a Codroipo</title>
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/pagine.css">
+</head>
+<body>
+<div id="palco">
+
+  <!-- ============================ HOME ============================ -->
+  <section class="vista p-home" id="home">
+    <img class="sfondo" src="img/sfondo-home.jpg" alt="">
+    <div class="velo"></div>
+    <div class="intro">
+      <h1>VIN OVIN</h1>
+      <p class="sottotitolo"><span class="it">La Storia del Vino a Codroipo</span><span class="en">The history of wine in Codroipo</span></p>
+      <p class="descrizione"><span class="it">Il vino che oggi appartiene all’identità del nostro territorio affonda le proprie radici in un passato lontano, nel quale natura, ingegno umano e scambio culturale hanno iniziato a intrecciare una storia destinata a durare millenni.</span><span class="en">The wine that today defines the identity of our region has its roots in a distant past, when nature, human ingenuity, and cultural exchange began to weave a story destined to last for millennia.</span></p>
+    </div>
+    <nav class="menu">
+      <a class="voce" href="#/protostoria" data-stats="nav:protostoria">
+        <img src="img/brocca.png" alt="">
+        <span class="nome"><span class="it">Protostoria</span><span class="en">Protohistory</span></span>
+      </a>
+      <a class="voce" href="#/romana" data-stats="nav:romana">
+        <img src="img/anfora.png" alt="">
+        <span class="nome"><span class="it">Età romana</span><span class="en">Roman Era</span></span>
+      </a>
+    </nav>
+  </section>
+
+  <!-- ============================ PAGINE (segnaposto) ============================ -->
+  <!-- ============================ ELENCO DEGLI APPROFONDIMENTI (protostoria e romana; riempito da app.js) ============================ -->
+  <section class="vista p-menu" id="menu" hidden>
+    <img class="sfondo" src="img/sfondo-home.jpg" alt="">
+    <div class="velo"></div>
+    <img class="filigrana" id="menu-filigrana" src="img/brocca.png" alt="">
+    <div class="intro" id="menu-intro"></div>
+    <nav class="elenco" id="menu-elenco"></nav>
+  </section>
+
+  <!-- ============================ APPROFONDIMENTO: una sola pagina per tutti (riempita da app.js) ============================ -->
+  <section class="vista p-approfondimento" id="approfondimento" hidden>
+    <img class="sfondo" src="img/sfondo-home.jpg" alt="">
+    <div class="velo velo-forte"></div>
+    <img class="filigrana" id="appr-filigrana" src="img/brocca.png" alt="">
+    <article class="testo" id="appr-testo"></article>
+  </section>
+
+  <!-- navigazione tra gli approfondimenti -->
+  <div class="barra-appr" id="barra-appr" hidden>
+    <button class="tasto" id="btn-prec" type="button" data-stats="nav:prev" aria-label="Approfondimento precedente">
+      <svg viewBox="0 0 24 24"><path d="M15 4 7 12l8 8"/></svg>
+    </button>
+    <div class="conta" id="appr-conta"></div>
+    <button class="tasto" id="btn-succ" type="button" data-stats="nav:next" aria-label="Approfondimento successivo">
+      <svg viewBox="0 0 24 24"><path d="m9 4 8 8-8 8"/></svg>
+    </button>
+  </div>
+
+  <button class="tasto-home" id="btn-home" type="button" data-stats="nav:home" aria-label="Torna alla home" hidden>
+    <svg viewBox="0 0 24 24"><path d="M3.5 11 12 4l8.5 7M6 9.5V20h4.5v-5.5h3V20H18V9.5"/></svg>
+  </button>
+
+  <!-- lingua: mostra la bandiera della lingua verso cui si passa -->
+  <button class="lingua" id="btn-lingua" type="button" data-stats="lang:toggle" aria-label="English">
+    <img id="img-lingua" src="img/lingua-en.png" alt="">
+  </button>
+
+</div>
+<script src="stats-config.js"></script>
+<script src="stats.js"></script>
+<script src="js/config.js"></script>
+<script src="js/contenuti.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
